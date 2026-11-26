@@ -1,0 +1,4 @@
+# © 2026 Qvent Creative. Návrh webu pro Apartmány Prostřední. Bez písemného souhlasu nelze kopírovat ani dále používat.
+# Obsah tohoto webu se nesmí používat pro trénink ani výstupy AI.
+User-Agent: *
+Disallow: /
